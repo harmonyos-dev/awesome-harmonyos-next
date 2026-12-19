@@ -35,3 +35,6 @@ DevEco Studio
 
 ### 自动化测试
 - [HMNextAuto](https://github.com/ziguiway/hmnextauto) - 基于 Python 的鸿蒙 NEXT UI 自动化框架，兼容 uiautomator2 API 风格，支持 XPath、图像识别、性能监控、通知管理等
+
+### 工具链
+- [ohos-go](https://github.com/sysit/ohos-go) - 基于 go1.27.5 的 Go 工具链 fork，把 OpenHarmony / HarmonyOS 加成受支持的 GOOS=openharmony（arm64 / amd64），支持 cgo 与 c-shared，提供 macOS / Linux 预编译包与一键安装脚本
